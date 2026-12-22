@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 456" role="img" aria-labelledby="title desc"><title id="title">Br8100 macro-F1 across three training seeds</title><desc id="desc">Dots show individual runs. The Tissue-JEPA mean is 71.636 percent. The shuffled-target mean is 71.559 percent.</desc><rect width="960" height="456" fill="#fff" rx="14"/><g font-family="Arial,sans-serif" fill="#292439">
+<text x="28" y="39" font-size="26" text-anchor="start" font-weight="700" fill="#292439">Cortical layer prediction</text>
+<text x="28" y="69" font-size="18" text-anchor="start" font-weight="400" fill="#696379">Macro-F1 (%)  ·  3,110 spots from four sections</text>
+<text x="920" y="69" font-size="18" text-anchor="end" font-weight="700" fill="#292439">Mean</text>
+<path d="M250.0 93 V366" stroke="#e4dfeb"/>
+<text x="250.0" y="393" font-size="17" text-anchor="middle" font-weight="400" fill="#292439">69.5</text>
+<path d="M363.0 93 V366" stroke="#e4dfeb"/>
+<text x="363.0" y="393" font-size="17" text-anchor="middle" font-weight="400" fill="#292439">70.0</text>
+<path d="M476.0 93 V366" stroke="#e4dfeb"/>
+<text x="476.0" y="393" font-size="17" text-anchor="middle" font-weight="400" fill="#292439">70.5</text>
+<path d="M589.0 93 V366" stroke="#e4dfeb"/>
+<text x="589.0" y="393" font-size="17" text-anchor="middle" font-weight="400" fill="#292439">71.0</text>
+<path d="M702.0 93 V366" stroke="#e4dfeb"/>
+<text x="702.0" y="393" font-size="17" text-anchor="middle" font-weight="400" fill="#292439">71.5</text>
+<path d="M815.0 93 V366" stroke="#e4dfeb"/>
+<text x="815.0" y="393" font-size="17" text-anchor="middle" font-weight="400" fill="#292439">72.0</text>
+<text x="28" y="126" font-size="20" text-anchor="start" font-weight="400" fill="#55546d">Supervised</text>
+<text x="920" y="126" font-size="21" text-anchor="end" font-weight="700" fill="#55546d">69.998</text>
+<path d="M305.7611423518519 119 H421.7138203824921" stroke="#55546d" stroke-width="2"/>
+<circle cx="305.7611423518519" cy="119" r="6.5" fill="#55546d" stroke="white" stroke-width="1.5"/>
+<circle cx="421.7138203824921" cy="119" r="6.5" fill="#55546d" stroke="white" stroke-width="1.5"/>
+<circle cx="360.249565631819" cy="119" r="6.5" fill="#55546d" stroke="white" stroke-width="1.5"/>
+<text x="28" y="181" font-size="20" text-anchor="start" font-weight="400" fill="#55546d">Best prior control</text>
+<text x="920" y="181" font-size="21" text-anchor="end" font-weight="700" fill="#55546d">71.471</text>
+<rect x="689.4254509623154" y="168" width="12" height="12" fill="#55546d"/>
+<text x="28" y="236" font-size="20" text-anchor="start" font-weight="400" fill="#55546d">Matched fixed</text>
+<text x="920" y="236" font-size="21" text-anchor="end" font-weight="700" fill="#55546d">71.503</text>
+<rect x="696.6316335261461" y="223" width="12" height="12" fill="#55546d"/>
+<text x="28" y="291" font-size="20" text-anchor="start" font-weight="400" fill="#187c77">Shuffled targets</text>
+<text x="920" y="291" font-size="21" text-anchor="end" font-weight="700" fill="#187c77">71.559</text>
+<path d="M677.5490091869401 284 H748.9963108838161" stroke="#187c77" stroke-width="2"/>
+<circle cx="719.2186411215131" cy="284" r="6.5" fill="#187c77" stroke="white" stroke-width="1.5"/>
+<circle cx="677.5490091869401" cy="284" r="6.5" fill="#187c77" stroke="white" stroke-width="1.5"/>
+<circle cx="748.9963108838161" cy="284" r="6.5" fill="#187c77" stroke="white" stroke-width="1.5"/>
+<text x="28" y="346" font-size="20" text-anchor="start" font-weight="700" fill="#6941a5">Tissue-JEPA</text>
+<text x="920" y="346" font-size="21" text-anchor="end" font-weight="700" fill="#6941a5">71.636</text>
+<path d="M710.4374161583042 339 H750.143706604697" stroke="#6941a5" stroke-width="2"/>
+<circle cx="750.143706604697" cy="339" r="6.5" fill="#6941a5" stroke="white" stroke-width="1.5"/>
+<circle cx="737.8188055979742" cy="339" r="6.5" fill="#6941a5" stroke="white" stroke-width="1.5"/>
+<circle cx="710.4374161583042" cy="339" r="6.5" fill="#6941a5" stroke="white" stroke-width="1.5"/>
+<text x="28" y="435" font-size="17" text-anchor="start" font-weight="400" fill="#696379">Dots show seeds 17, 42 and 73. Squares show single fixed classifiers.</text>
+</g></svg>

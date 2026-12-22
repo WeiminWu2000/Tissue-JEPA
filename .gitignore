@@ -1,0 +1,13 @@
+raw/
+artifacts/
+results/
+source/
+logs/
+figures/
+__pycache__/
+.ruff_cache/
+.pytest_cache/
+*.npy
+*.npz
+*.pt
+.venv/

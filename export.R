@@ -1,0 +1,12 @@
+load('raw/sce.Rdata')
+d=attr(attr(sce,'colData'),'listData')
+g=attr(attr(attr(sce,'rowRanges'),'elementMetadata'),'listData')
+a=attr(attr(attr(sce,'assays'),'data'),'listData')$counts
+stopifnot(length(d$barcode)==attr(a,'Dim')[2],length(g$gene_name)==attr(a,'Dim')[1])
+cols=c('sample_name','subject','barcode','tissue','row','col','imagerow','imagecol')
+write.csv(as.data.frame(d[cols]),'raw/spots.csv',row.names=FALSE)
+write.csv(data.frame(name=g$gene_name,id=g$gene_id),'raw/genes.csv',row.names=FALSE)
+for(k in c('i','p','x'))writeBin(if(k=='x')as.numeric(attr(a,k)) else as.integer(attr(a,k)),paste0('raw/',k,'.bin'))
+print(attr(a,'Dim'));print(table(d$sample_name,d$subject))
+stopifnot(system('python geometry.py')==0)
+write.csv(data.frame(section=d$sample_name,barcode=d$barcode,label=d$layer_guess_reordered_short),'raw/annotations.csv',row.names=FALSE)
